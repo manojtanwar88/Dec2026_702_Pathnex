@@ -1,0 +1,6 @@
+3 hour - kubernetes revision
+2 hour - terraform & Helm charts revise
+2 hour - notes revise
+2 hour - previous month video watch
+1 hour - english practise from utube
+1 hour - understands code before push on git. 
