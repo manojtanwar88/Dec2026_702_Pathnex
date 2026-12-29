@@ -1,0 +1,5 @@
+3 hour - morning class revise
+2 hour - practical practise on aws
+2 hour - CI-CD pipelines
+2 hour - github
+1 hour - code push on github
